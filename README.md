@@ -1,6 +1,7 @@
 # csc340-assignment3
 
 ## Link to Render site
+https://csc340-assignment3-bq0g.onrender.com
 
 ## API Endpoints
 - GET /api/chars: Displays all characters, including characterId, name, description, debut game and starting class.
