@@ -45,10 +45,10 @@ public class PostService {
   }
 
   public List<Post> searchPosts(String keyword) {
-    return postRepository.findByTitleContainingIgnoreCaseOrContentContainingIgnoreCase(keyword, keyword);
+    return postRepository.findByNameContainingIgnoreCase(keyword);
   }
 
-  public List<Post> getPostsByAuthor(String author) {
-    return postRepository.findByAuthorContainingIgnoreCase(author);
+  public List<Post> getPostsByStartClass(String startClass) {
+    return postRepository.findByStartClassContainingIgnoreCase(startClass);
   }
 }
