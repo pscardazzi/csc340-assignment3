@@ -27,7 +27,7 @@
     <!--Search bar-->
     <div class="search-container">
         <form action="/search" method="get" class="d-flex mb-3">
-        <input class="form-control me-2" type="search" name="query" placeholder="Search by name or starting class..."
+        <input class="form-control me-2" type="search" name="query" placeholder="Search by name..."
           aria-label="Search">
         <button class="btn btn-info btn-outline-success" type="submit">Search</button>
         </form>
